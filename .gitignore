@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Server database (back it up separately; never commit real user data)
+server/data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Android signing key and passwords (back these up somewhere safe)
+mobile/credentials/
+
+# Built apps
+release/
